@@ -18,7 +18,7 @@ FROM base AS runner
 WORKDIR /app 
 COPY --from=pruner /app/out/full/ ./ 
 COPY --from=installer /app/node_modules ./node_modules  
-COPY --from=installer /app/apps/api/node_mdoules ./apps/api/node_modules  
+COPY --from=installer /app/apps/api/node_modules ./apps/api/node_modules  
 
 EXPOSE 5000 
 
